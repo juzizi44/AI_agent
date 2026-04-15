@@ -72,15 +72,7 @@ Windows 一键启动：
 
 访问：http://localhost:9900
 
-## API 接口
 
-| 功能 | 方法 | 路径 |
-|------|------|------|
-| 普通对话 | POST | `/api/chat` |
-| 流式对话 | POST | `/api/chat_stream` |
-| 文件上传 | POST | `/api/upload` |
-| AIOps 调研（流式） | POST | `/api/aiops/stream` |
-| 健康检查 | GET | `/api/health` |
 
 ## 项目结构
 
