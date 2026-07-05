@@ -86,3 +86,8 @@
 3. 前端实时展示：`解析输入 ✅ → 获取视频信息 ✅ → 提取关键词 ✅ → 采集新闻 ✅ → 分析评论 ✅ → 检索知识库 ✅ → 生成报告 ✅`
 4. 最终输出结构化 Markdown 调研报告，含评论情感分析、行业关联分析、行动建议
 
+
+![alt text](image.png)
+![alt text](image-1.png)
+![alt text](image-2.png)
+![alt text](image-3.png)
